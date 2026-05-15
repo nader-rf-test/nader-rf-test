@@ -1,16 +1,25 @@
-## Hi there 👋
+# Nader Nekooi
 
-<!--
-**nader-rf-test/nader-rf-test** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Principal RF & Test Automation Consultant  
+Austin, TX  
 
-Here are some ideas to get you started:
+[[LinkedIn]](https://www.linkedin.com/in/nader-nekooi-8281b52/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I help engineering and production teams develop, automate, and scale RF test systems from bench validation to production readiness.
+
+My focus areas include RF test engineering, ATE development, Python-based test automation, bench-to-production correlation, data-driven debug, and high-reliability test architecture.
+
+### Core Skills
+
+- RF test and measurement
+- ATE test development
+- Python test automation
+- Bench-to-ATE correlation
+- Production test readiness
+- Yield improvement and debug
+- Phase noise, jitter, spurious, EVM, and spectral purity
+- Test architecture for aerospace, defense, and high-reliability electronics
+
+### Current Focus
+
+Building scalable RF and automated test solutions that connect requirements, instrumentation, software, and production execution.
